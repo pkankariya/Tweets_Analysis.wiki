@@ -18,3 +18,14 @@ Phase 2 execution resulted in the completion of the following tasks.
 The results generated from the queries processed using Spark SQL are stored into the log file in text format.
 
 [Query Processing Output Log](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/log.txt)
+
+### Analysis of Twitter Data:
+The different queries processed using Spark SQL on the data collected from twitter resulted in the analysis as follows.
+
+#### Languages Used:
+
+#### Countries Active:
+
+#### Trending Hashtags:
+
+#### Trending Hashtags of COunty
