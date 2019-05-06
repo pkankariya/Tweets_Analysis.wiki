@@ -73,3 +73,9 @@ The different queries processed using Spark SQL on the data collected from twitt
 
 ### Learning Outcomes:
 Phase 2 of the project enabled us understand how data collected may be process and analyzed, along with the visualization of presentation of results in a user-friendly format.
+
+### References:
+* Google search
+* https://github.com/jasonwilson88/BDProject
+* https://github.com/htata31/PB_PROJECT/wiki/PHASE-2
+* https://github.com/SaiSriNarne/TwitterDataAnalysisNFL/tree/master/SparkSQl
