@@ -44,11 +44,20 @@ The different queries processed using Spark SQL on the data collected from twitt
 
 #### Countries with Verified Accounts:
 
+[Spread of verified accounts associated with the tweets across different countries](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/Verified%20Accounts%20By%20Country.jpeg)
+
 #### Followers of Verified Accounts Grouped By Language:
+
+[Distribution of all the verified accounts associated with the tweets extracted, grouped based on the language used](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/Average%20Followers%20count%20of%20Verified%20Accounts%20By%20Languages.jpeg)
 
 #### Top 10 Users Mentioned:
 
+[Users most frequently mentioned across the tweets collected](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/Top%2010%20User%20Mentions.jpeg)
+
 #### Most Frequently Used Language By Country:
+
+[Number of different languages used by different countries](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/Most%20number%20of%20Language%20used%20in%20each%20Country.jpeg)
 
 #### Year-wise Number of Users:
 
+[Distribution of the number of users using twitter over the years](https://github.com/pkankariya/Tweets_Analysis/blob/master/Tweet_Analysis/Number%20of%20Users%20per%20year.jpeg)
