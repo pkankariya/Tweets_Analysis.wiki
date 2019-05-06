@@ -1,7 +1,7 @@
 # PROJECT PHASE 2
 
-* Name: POONAM KANKARIYA
-* SSO: 16277883
+* Name: _**POONAM KANKARIYA**_
+* SSO: **_16277883_**
 
 ## Twitter Query Processing and Data Analysis
 
@@ -11,7 +11,7 @@
 The phase of the project involved extraction of more than 100K tweets of data, create spark based SQL queries and analyse them with the visual of results made available in graphical presentation.
 
 ### Tools Used:
-The project has been primarily developed in JAVA. Spark SQL has been used to create the analytical queries. JFreeChart enabled visual representation of the output in the form of different graphs. Maven enabled the building process and maintenance of the libraries and others aspects required for the development and execution of the project. Also, container technology "Docker" has been used to containerize the entire project to ease the process of accessing and executing the project as and when required using the following command.
+The project has been primarily developed in **_JAVA_**. **_Spark SQL_** has been used to create the analytical queries. _**JFreeChart**_ enabled visual representation of the output in the form of different graphs. "**_Maven_**" enabled the building process and maintenance of the libraries and others aspects required for the development and execution of the project. Also, container technology "**_Docker_**" has been used to containerize the entire project to ease the process of accessing and executing the project as and when required using the following command.
 
 #### docker run -v C:/Users/Anurag/Desktop/PB_Final_Results/:/root/spark-project pkankariya/poonamk:firsttry 
 
@@ -22,7 +22,7 @@ Phase 2 execution resulted in the completion of the following tasks.
 * Results generated from query processing have been visualized in graphical form
 
 ### Data Collection:
-Using the API keys associated with Twitter development account, more than 100K tweets have been extracted in a file in JSON format.
+Using the API keys associated with Twitter development account, more than 100K tweets have been extracted in a file in _**JSON **_format.
 
 [Tweets collected](https://mailmissouri-my.sharepoint.com/:u:/g/personal/pkkdg_mail_umkc_edu/ERqbVMuZTK1ApsALfhoM1J0BX2N37cmxuEEQdJlOfKQixw?e=t9pUqm)
 
