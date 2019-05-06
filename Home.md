@@ -28,4 +28,17 @@ The different queries processed using Spark SQL on the data collected from twitt
 
 #### Trending Hashtags:
 
-#### Trending Hashtags of COunty
+#### Trending Hashtags Popular By Country:
+
+#### Verified v/s Unverified Accounts:
+
+#### Countries with Verified Accounts:
+
+#### Followers of Verified Accounts Grouped By Language:
+
+#### Top 10 Users Mentioned:
+
+#### Most Frequently Used Language By Country:
+
+#### Year-wise Number of Users:
+
