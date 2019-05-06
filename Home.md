@@ -1,5 +1,8 @@
 # PROJECT PHASE 2
 
+* Name: POONAM KANKARIYA
+* SSO: 16277883
+
 ## Twitter Query Processing and Data Analysis
 
 [Final Project Code](https://mailmissouri-my.sharepoint.com/:f:/g/personal/pkkdg_mail_umkc_edu/EnaKX9kv1FhBtAqvewLGxTYBp5Jxsdxk--GPI2PkQQx8wQ?e=w5p30L)
