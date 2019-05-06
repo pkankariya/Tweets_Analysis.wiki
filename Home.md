@@ -2,6 +2,8 @@
 
 ## Twitter Query Processing and Data Analysis
 
+[Final Project Code](https://mailmissouri-my.sharepoint.com/:f:/g/personal/pkkdg_mail_umkc_edu/EnaKX9kv1FhBtAqvewLGxTYBp5Jxsdxk--GPI2PkQQx8wQ?e=w5p30L)
+
 ### Overview:
 The phase of the project involved extraction of more than 100K tweets of data, create spark based SQL queries and analyse them with the visual of results made available in graphical presentation.
 
@@ -13,6 +15,11 @@ Phase 2 execution resulted in the completion of the following tasks.
 * Extracted more than 100K tweets using the API keys generated during phase 1
 * More than 10 analytical queries have been written and executed
 * Results generated from query processing have been visualized in graphical form
+
+### Data Collection:
+Using the API keys associated with Twitter development account, more than 100K tweets have been extracted in a file in JSON format.
+
+[Tweets collected](https://mailmissouri-my.sharepoint.com/:u:/g/personal/pkkdg_mail_umkc_edu/ERqbVMuZTK1ApsALfhoM1J0BX2N37cmxuEEQdJlOfKQixw?e=t9pUqm)
 
 ### Query Processing Analytics Results:
 The results generated from the queries processed using Spark SQL are stored into the log file in text format.
