@@ -11,7 +11,7 @@
 The phase of the project involved extraction of more than 100K tweets of data, create spark based SQL queries and analyse them with the visual of results made available in graphical presentation.
 
 ### Tools Used:
-The project has been primarily developed in **_JAVA_**. **_Spark SQL_** has been used to create the analytical queries. _**JFreeChart**_ enabled visual representation of the output in the form of different graphs. "**_Maven_**" enabled the building process and maintenance of the libraries and others aspects required for the development and execution of the project. Also, container technology "**_Docker_**" has been used to containerize the entire project to ease the process of accessing and executing the project as and when required using the following command.
+The project has been primarily developed in **_JAVA_**. **_Spark SQL_** has been used to create the analytical queries. _**JFreeChart**_ enabled visual representation of the output in the form of different graphs. _**Maven**_ enabled the building process and maintenance of the libraries and others aspects required for the development and execution of the project. Also, container technology "_**Docker**_" has been used to containerize the entire project to ease the process of accessing and executing the project as and when required using the following command.
 
 #### docker run -v C:/Users/Anurag/Desktop/PB_Final_Results/:/root/spark-project pkankariya/poonamk:firsttry 
 
