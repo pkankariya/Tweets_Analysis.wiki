@@ -1,7 +1,8 @@
 # PROJECT PHASE 2
 
-* Name: _**POONAM KANKARIYA**_
-* SSO: **_16277883_**
+Team Members:
+* Poonam Kankariya
+* Vidyullatha Kaza
 
 ## Twitter Query Processing and Data Analysis
 
